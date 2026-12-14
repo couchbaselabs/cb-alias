@@ -31,6 +31,8 @@ couchbase-server:
     stable:   '8.1.0-2387'
   '8.5':
     stable:   '8.5.0-1614'
+  '8.6':
+    stable:   '8.6.0-1069'
 
 # Other_products:
 couchbase-operator:
